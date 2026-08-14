@@ -9,9 +9,13 @@ type: application
 # require a chart change to be deployable.
 #
 # appVersion doubles as the default image tag (see _helpers.tpl janeway.image),
-# so it has to name a tag that tengen-systems/janeway has actually published.
+# so it has to name a tag that tengen-systems/janeway has actually published —
+# hence the leading "v". That repo releases through Diatreme, which tags images
+# `v<version>`, so an appVersion of "0.0.1" would resolve to an image tag that
+# does not exist. Unconventional, and deliberate: the alternative is every
+# consumer having to pin image.tag by hand.
 version: 0.1.0
-appVersion: "0.1.0"
+appVersion: "v0.0.1"
 
 home: https://janeway.systems
 sources:

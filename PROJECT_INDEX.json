@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-01",
+  "generated": "2026-12-23",
   "name": "magmamoose/charts",
   "description": "Helm charts for MagmaMoose infrastructure, published as OCI artifacts to ghcr.io/magmamoose/charts.",
   "charts": [
@@ -29,7 +29,7 @@
     "versioning": "GitVersion via Diatreme, triggered by conventional-commit push to main"
   },
   "ci": {
-    "lint": "ct lint",
+    "lint": "helm lint per chart (chart-testing-action deliberately not used)",
     "render_validate": "helm template | kubeconform -strict -summary",
     "workflows": [
       ".github/workflows/ci.yml",

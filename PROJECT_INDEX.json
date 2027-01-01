@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-30",
   "name": "magmamoose/charts",
   "description": "Helm charts for MagmaMoose infrastructure, published as OCI artifacts to ghcr.io/magmamoose/charts.",
   "charts": [
@@ -53,7 +53,7 @@
     "charts/dunmir-agent/templates/_guards.tpl": "preflight check — fails if secrets.create=false and existingSecretName is unset",
     "charts/dunmir-agent/templates/deployment.yaml": "single-replica Deployment (Recreate strategy — agent must not run as two pods)",
     "charts/dunmir-agent/templates/configmap.yaml": "agent config rendered from values into /etc/dunmir/config.yaml",
-    "charts/dunmir-agent/templates/secret.yaml": "secret scaffolding (control-plane token, router credentials)",
+    "charts/dunmir-agent/templates/secret.yaml": "env Secret from values secrets.data (create=true), plus git deploy-key Secret from git.sshKey/git.knownHosts",
     "charts/dunmir-agent/templates/pvc.yaml": "PersistentVolumeClaim for git-backed config export storage",
     "charts/dunmir-agent/templates/serviceaccount.yaml": "ServiceAccount (token automount disabled — agent does not call the k8s API)",
     "charts/dunmir-agent/templates/networkpolicy.yaml": "optional NetworkPolicy",
